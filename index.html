@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Devaraj K: Warehouse Operations and Python Developer</title>
+<meta name="claude:search" content="Portfolio of Devaraj K, an LTL and warehouse operations supervisor who also builds Python and Django back ends. A logistics-themed page with a clickable dispatch line, work history, projects, skills, education and contact details.">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9ebec;--card:#fff;--ink:#16202b;--mute:#4d5a68;--blue:#14366b;--on:#fff;--yellow:#f5b400;--link:#14366b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101821;--card:#1a2532;--ink:#eef1f4;--mute:#a9b6c4;--blue:#173b70;--link:#8fb8ff}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#101821;--card:#1a2532;--ink:#eef1f4;--mute:#a9b6c4;--blue:#173b70;--link:#8fb8ff}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif}
+h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(3.4rem,13vw,7.5rem);margin:0}
+h2{font-size:2.3rem;border-left:12px solid var(--yellow);padding-left:14px}
+h3{font-size:1.5rem}
+a{color:var(--link);font-weight:600}
+:focus-visible{outline:3px solid #e4611e;outline-offset:2px}
+.w{max-width:960px;margin:auto;padding:0 20px}
+header{background:var(--blue);color:var(--on);padding:18px 0 40px}
+nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:44px}
+nav a,header a{color:#fff}
+header p{font-size:1.2rem;max-width:36em}
+.btn{display:inline-block;background:var(--yellow);color:#16202b!important;padding:10px 18px;text-decoration:none;margin:0 8px 8px 0}
+.tape{height:14px;background:repeating-linear-gradient(-45deg,#f5b400 0 18px,#16202b 18px 36px)}
+section{padding-top:52px}
+.line{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px}
+.line button{font:700 1.2rem 'Barlow Condensed','Arial Narrow',sans-serif;background:var(--card);color:var(--ink);border:0;border-bottom:6px solid var(--mute);padding:14px 8px;cursor:pointer}
+.line button[aria-pressed=true]{background:var(--yellow);color:#16202b;border-color:#16202b}
+.box{background:var(--card);padding:20px 24px;margin-bottom:14px}
+#out{min-height:5.5em;margin-top:6px}
+.when{color:var(--mute);margin-top:-.3em}
+ul{padding-left:20px}
+dl{display:grid;grid-template-columns:minmax(110px,190px) 1fr;margin:0;background:var(--card)}
+dt,dd{margin:0;padding:12px 16px;border-bottom:2px solid var(--bg)}
+dt{font-weight:600}
+footer{margin-top:60px;background:var(--blue);color:#fff;padding-bottom:40px}
+footer h2{margin-top:40px}
+footer a{color:#fff;overflow-wrap:anywhere}
+@media(max-width:560px){dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+header{background:radial-gradient(circle at 85% 15%,#2b62b5,transparent 45%),linear-gradient(160deg,#0b1d3f,#14366b);padding-bottom:0;overflow:hidden}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:32px;align-items:center}
+h1{text-shadow:5px 5px 0 #e4611e}
+.label{background:#fff;color:#16202b;padding:18px;border-radius:6px;transform:rotate(3deg);box-shadow:10px 12px 0 #0006}
+.label b{display:block;font:700 1.7rem 'Barlow Condensed',sans-serif;border-bottom:3px solid #16202b;margin-bottom:8px}
+.bars{height:48px;margin-top:12px;background:repeating-linear-gradient(90deg,#16202b 0 3px,#fff 3px 5px,#16202b 5px 6px,#fff 6px 11px)}
+.road{position:relative;height:120px;margin-top:20px;border-bottom:22px solid #16202b}
+.road:after{content:"";position:absolute;left:0;right:0;bottom:-13px;height:4px;background:repeating-linear-gradient(90deg,#f5b400 0 30px,transparent 30px 60px);animation:lane .6s linear infinite}
+.truck{position:absolute;bottom:-4px;width:210px;left:-220px;z-index:1;animation:drive 9s linear infinite}
+@keyframes drive{to{left:100%}}
+@keyframes lane{to{transform:translateX(60px)}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;padding-top:32px}
+.stats div{background:var(--card);border-top:8px solid #e4611e;padding:14px 18px;box-shadow:0 8px 0 #0002}
+.stats b{display:block;font:700 2.6rem 'Barlow Condensed',sans-serif}
+.track{height:10px;background:var(--card);margin:14px 0 0}
+.track i{display:block;height:100%;background:#e4611e;transition:width .4s}
+#work .box{border-left:6px dashed var(--yellow);position:relative;margin-left:18px}
+#work .box:before{content:"";position:absolute;left:-17px;top:24px;width:28px;height:28px;border-radius:50%;background:#e4611e;border:5px solid var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.grid .box{margin:0;padding-top:0;box-shadow:0 10px 0 #0002;transition:transform .2s}
+.grid .box:hover{transform:translateY(-6px)}
+.grid .box:before{content:"";display:block;height:56px;margin:0 -24px 18px;background:repeating-linear-gradient(90deg,var(--c) 0 16px,#0004 16px 20px,var(--c) 20px 26px)}
+.chips span{display:inline-block;background:var(--bg);border-bottom:3px solid var(--yellow);padding:3px 10px;margin:0 6px 8px 0}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.label{transform:none}}
+@media(prefers-reduced-motion:reduce){.truck{animation:none;left:20px}.road:after{animation:none}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav aria-label="Sections"><a href="#line">Dispatch line</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Devaraj K</h1>
+<p>LTL and warehouse operations supervisor in Chennai. I keep orders moving from pick list to truck, and I build back ends in Python and Django.</p>
+<a class="btn" href="#contact">Contact me</a><a class="btn" href="https://github.com/Deva-Profile" target="_blank" rel="noopener">View GitHub</a></div>
+<div class="label"><b>Ready to dispatch</b>From: Gummidipoondi, Chennai 601 201<br>Contents: WMS, SAP (basics), Python, Django<br>Handling: every serial number verified<div class="bars"></div></div></div></div>
+<div class="road"><svg class="truck" viewBox="0 0 210 100" aria-hidden="true"><rect width="135" height="72" rx="4" fill="#f5b400"/><path d="M142 20h38l26 30v28h-64z" fill="#e4611e"/><path d="M152 28h24l17 22h-41z" fill="#cfe4ff"/><rect y="72" width="206" height="10" fill="#0b1220"/><text x="67" y="45" text-anchor="middle" font-size="24" font-weight="700" fill="#16202b">LTL</text><g fill="#0b1220" stroke="#fff" stroke-width="5"><circle cx="30" cy="84" r="13"/><circle cx="66" cy="84" r="13"/><circle cx="174" cy="84" r="13"/></g></svg></div></header>
+<div class="tape"></div>
+<main class="w">
+<div class="stats"><div><b>8.4</b>M.Sc. Computer Science CGPA</div><div><b>1 year</b>Python and Django internship</div><div><b>3</b>Back-end projects</div></div>
+<section id="line"><h2>How an order leaves my dock</h2>
+<p>Select a stage to see what I do there.</p>
+<div class="line" id="stages"></div>
+<div class="track"><i id="bar"></i></div><div class="box" id="out" aria-live="polite"></div></section>
+
+<section id="work"><h2>Experience</h2>
+<div class="box"><h3>LTL Supervisor, Boxman Logistics</h3><p class="when">13 April 2026 to present</p>
+<ul><li>Direct daily order picking, LTL staging, and vehicle loading and unloading.</li><li>Manage inventory in the WMS and keep Outbound Delivery (OBD) logs.</li><li>Verify serial numbers and send dispatch reports.</li><li>Take part in stock audits and reconcile system records.</li></ul></div>
+<div class="box"><h3>Python and Django Developer Intern, Leora Infotech</h3><p class="when">1-year internship</p>
+<ul><li>Built and optimised server-side applications and REST APIs with Python, Django and MySQL.</li><li>Helped with schema design, query optimisation, token authentication and API testing in Postman.</li></ul></div></section>
+
+<section id="projects"><h2>Projects</h2><div class="grid">
+<div class="box" style="--c:#2e7d4f"><h3>Agriculture Management System</h3><p>Freelance back end built as two Django microservices (users; products, crops and orders) on a shared MySQL database, with a React front end by a collaborator. Dockerised and deployed on Render.</p><a href="https://microservice-user-service.onrender.com" target="_blank" rel="noopener">Open user service</a> &nbsp; <a href="https://microservice-product-service.onrender.com" target="_blank" rel="noopener">Open product service</a></div>
+<div class="box" style="--c:#e4611e"><h3>Movie and Booking System</h3><p>Django platform joining movie listings with ticket booking, with authentication and automated voice call notifications through Twilio.</p></div>
+<div class="box" style="--c:#2b62b5"><h3>Restaurant Management System</h3><p>Menu management, table reservations, order processing, secure login and GST-inclusive PDF invoices built with ReportLab.</p></div></div></section>
+
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Logistics</dt><dd class="chips"><span>LTL operations and staging</span><span>vehicle loading and unloading</span><span>order picking supervision</span><span>stock audit</span><span>OBD coordination</span><span>barcode and serial scanning</span><span>dispatch reporting</span></dd>
+<dt>Systems and office</dt><dd class="chips"><span>WMS</span><span>SAP (basics)</span><span>MS Office</span><span>email coordination</span></dd>
+<dt>Programming</dt><dd class="chips"><span>Python</span><span>Django</span><span>Django REST Framework</span></dd>
+<dt>Databases</dt><dd class="chips"><span>MySQL</span><span>SQLite</span><span>PostgreSQL</span></dd>
+<dt>Tools</dt><dd class="chips"><span>Docker</span><span>Postman</span><span>Git and GitHub</span><span>Render</span><span>VS Code</span><span>Windows and Linux</span></dd></dl></section>
+
+<section><h2>Education</h2>
+<div class="box"><h3>M.Sc. Computer Science</h3><p>University of Madras, Shree Chandraprabhu Jain College, 2022 to 2024. CGPA 8.4</p></div>
+<div class="box"><h3>B.C.A. Computer Applications</h3><p>University of Madras, Shree Chandraprabhu Jain College, 2019 to 2022. CGPA 8.1</p></div></section>
+</main>
+<footer id="contact"><div class="tape"></div><div class="w"><h2>Contact</h2>
+<p>Gummidipoondi, Chennai</p>
+<p><a href="mailto:devarajk0323@gmail.com">devarajk0323@gmail.com</a><br><a href="tel:+917558164183">+91 75581 64183</a></p>
+<p><a href="https://www.linkedin.com/in/devaraj-k-ba5802328" target="_blank" rel="noopener">LinkedIn</a> &nbsp; <a href="https://github.com/Deva-Profile" target="_blank" rel="noopener">GitHub</a></p></div></footer>
+<script>
+const S=[['1. Pick','I assign incoming pick lists to pickers and direct the day’s picking.'],['2. Stage','I supervise accurate shipment staging in the LTL area.'],['3. Scan','I verify picked material by scanning serial numbers against order numbers.'],['4. Map OBD','I record and validate delivery and transport details, then map orders to OBD numbers and carriers.'],['5. Load','I oversee safe vehicle loading.'],['6. Report','I send timely dispatch reports by email.']];
+const box=document.getElementById('stages'),out=document.getElementById('out');
+S.forEach(([n,t],i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{[...box.children].forEach(c=>c.setAttribute('aria-pressed',c===b));out.textContent=t;document.getElementById('bar').style.width=(i+1)/S.length*100+'%'};box.append(b);if(!i)b.click()});
+</script>
+</body>
+</html>
